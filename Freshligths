@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Producto | TuHumo MX</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #111;
+            color: white;
+        }
+
+        /* HEADER */
+        header {
+            background: #000;
+            padding: 15px 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 { margin: 0; color: #fff; }
+        header a { color: #aaa; text-decoration: none; margin-left: 20px; }
+
+        /* CONTENEDOR DEL PRODUCTO */
+        .producto-container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+
+        /* IMAGEN DEL PRODUCTO */
+        .producto-img {
+            flex: 1 1 400px;
+        }
+
+        .producto-img img {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(255,255,255,0.1);
+        }
+
+        /* INFO DEL PRODUCTO */
+        .producto-info {
+            flex: 1 1 400px;
+        }
+
+        .producto-info h2 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .precio {
+            font-size: 28px;
+            color: #00ff8c;
+            margin-bottom: 20px;
+        }
+
+        .descripcion {
+            color: #ccc;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        /* BOTON DE COMPRA */
+        .btn-comprar {
+            display: inline-block;
+            background: #00ff8c;
+            color: #000;
+            padding: 15px 25px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 18px;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+
+        .btn-comprar:hover {
+            background: #00e67f;
+            transform: scale(1.05);
+        }
+
+        /* WHATSAPP FLOTANTE */
+        .whatsapp {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            background: #25D366;
+            color: white;
+            padding: 16px;
+            border-radius: 50%;
+            font-size: 24px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>TuHumo MX</h1>
+        <nav>
+            <a href="#">Inicio</a>
+            <a href="#">Productos</a>
+            <a href="#">Ofertas</a>
+        </nav>
+    </header>
+
+    <!-- CONTENEDOR DEL PRODUCTO -->
+    <div class="producto-container">
+
+        <!-- IMAGEN -->
+        <div class="producto-img">
+            <img src="https://images.unsplash.com/photo-1585386959984-a41552231693?q=80&w=800" 
+                 alt="Producto">
+        </div>
+
+        <!-- INFORMACIÓN -->
+        <div class="producto-info">
+            <h2>Vape Descartable 8000 Puffs</h2>
+            <div class="precio">$250 MXN</div>
+
+            <div class="descripcion">
+                Dispositivo de vapeo de alta duración con 8000 puffs, sabor intenso y batería de larga vida.  
+                Listo para usarse, sin recargas ni líquido adicional.  
+                Producto original, sellado y de calidad premium.
+            </div>
+
+            <a class="btn-comprar" 
+               href="https://wa.me/5210000000000?text=Hola%20me%20interesa%20este%20producto">
+               Comprar por WhatsApp
+            </a>
+        </div>
+    </div>
+
+    <!-- WHATSAPP -->
+    <a class="whatsapp" href="https://wa.me/5210000000000">💬</a>
+
+</body>
+</html>
